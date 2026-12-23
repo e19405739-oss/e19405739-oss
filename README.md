@@ -28,7 +28,7 @@ I'm an aspiring software developer interested in building useful technology, exp
 I enjoy exploring open-source projects, fixing bugs, improving software, and learning from developers around the world.
 
 ## 📫 Connect
-- GitHub: [@e19405739-oss](https://github.com/e19405739-oss)
+- GitHub: [emirhanayyildiz](https://github.com/emirhanayyildiz)
 
 - ## 🏆 Certifications & Achievements
 
