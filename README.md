@@ -1,16 +1,34 @@
-## Hi there 👋
 
-<!--
-**e19405739-oss/e19405739-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Emirhan Ayyıldız 👋
 
-Here are some ideas to get you started:
+### Young Developer | GökRadar Ar-Ge
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an aspiring software developer interested in building useful technology, exploring artificial intelligence, and contributing to open-source projects.
+
+## 🚀 Interests
+- Python Development
+- Artificial Intelligence
+- Web Development
+- Open Source Contributions
+- Automation
+
+## 🛠️ Technologies
+- Python
+- JavaScript
+- HTML5
+- CSS3
+- TypeScript
+
+## 💻 Featured Projects
+- **LUMA Studio** — An independent development project.
+- **GökRadar Ar-Ge** — Technology and software development.
+- **AI Status Hub** — Open-source contribution.
+
+## 🌍 Open Source
+I enjoy exploring open-source projects, fixing bugs, improving software, and learning from developers around the world.
+
+## 📫 Connect
+- GitHub: [@e19405739-oss](https://github.com/e19405739-oss)
+
+---
+*Building, learning, and improving every day.*
