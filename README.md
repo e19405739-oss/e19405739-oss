@@ -26,7 +26,7 @@ My current focus is on:
 ## Featured work
 
 ### [Luma Studio](https://github.com/emirhanayyildiz/luma-studio)
-**A small declarative language and standalone Web UI runtime.**
+**A small declarative language and standalone Web UI runtime.** · [Browser Playground source](https://github.com/emirhanayyildiz/luma-studio/blob/main/playground.html)
 
 - Own tokenizer, parser, and AST compilation pipeline
 - Reactive state system and component syntax
