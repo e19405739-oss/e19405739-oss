@@ -46,7 +46,7 @@ My current focus is on:
 
 **Tech:** React · TypeScript · TanStack · Vite · AI SDK · Supabase
 
-> The repository documents a test report of 33 passing tests. This is the recorded report, not a claim that the tests were rerun in every environment. The repository currently has no license file; check its terms before reusing the code.
+> The repository documents a test report of 33 passing tests. This is the recorded report, not a claim that the tests were rerun in every environment. The repository now includes an MIT license.
 
 ### [NexSearch](https://github.com/emirhanayyildiz/nexsearch)
 **A bilingual search interface built around a web relay.**
