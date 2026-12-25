@@ -10,6 +10,15 @@ Building practical software, exploring language runtimes, and learning through r
 
 </div>
 
+<div align="center">
+
+[![GitHub followers](https://img.shields.io/github/followers/emirhanayyildiz?style=for-the-badge&logo=github&label=Followers)](https://github.com/emirhanayyildiz?tab=followers)
+[![Public repositories](https://img.shields.io/badge/Public%20repositories-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/emirhanayyildiz?tab=repositories)
+[![Merged PR](https://img.shields.io/badge/Open%20Source-1%20Merged%20PR-2ea44f?style=for-the-badge&logo=github)](https://github.com/study8677/ai-status-hub/pull/29)
+[![CodePilot CI](https://github.com/emirhanayyildiz/codepilot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/emirhanayyildiz/codepilot/actions)
+
+</div>
+
 ---
 
 ## About
@@ -71,6 +80,13 @@ I contribute by investigating reported issues, preparing focused fixes, and addi
 | [Rocketbox Three.js #351](https://github.com/ch-bas/rocketbox-threejs/pull/351) | Restore animation error state after navigating back; add regression coverage | Open |
 
 The AI Status Hub contribution was merged by the maintainers. The Stopdeck and Rocketbox changes remain proposed pull requests and are not presented as accepted.
+
+## Engineering highlights
+
+- **Merged open-source contribution:** [AI Status Hub #29](https://github.com/study8677/ai-status-hub/pull/29), merged by the maintainers.
+- **Live language playground:** [Luma Studio Playground](https://luma-studio-playground.vercel.app/) — browser-based parsing and preview for supported components.
+- **Continuous integration:** [CodePilot GitHub Actions](https://github.com/emirhanayyildiz/codepilot/actions) — automated tests, lint checks, and production build.
+- **Code review in progress:** [Stopdeck #38](https://github.com/tohar241/stopdeck/pull/38) and [Rocketbox Three.js #351](https://github.com/ch-bas/rocketbox-threejs/pull/351).
 
 ## Skills & tools
 
