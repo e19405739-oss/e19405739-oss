@@ -1,50 +1,111 @@
-# Hi, I'm Emirhan Ayyıldız 👋
+<div align="center">
 
-### Young Developer | GökRadar Ar-Ge
+# Emirhan Ayyıldız
 
-I'm an aspiring software developer interested in building useful technology, exploring artificial intelligence, and contributing to open-source projects.
+**Software Developer · AI & Web Projects · Open-Source Contributor**
 
-## 🚀 Interests
-- Python Development
-- Artificial Intelligence
-- Web Development
-- Open Source Contributions
-- Automation
+Building practical software, exploring language runtimes, and learning through real-world code reviews and contributions.
 
-## 🛠️ Technologies
-- Python
-- JavaScript
-- HTML5
-- CSS3
-- TypeScript
+[GitHub](https://github.com/emirhanayyildiz) · [Luma Studio](https://github.com/emirhanayyildiz/luma-studio) · [CodePilot](https://github.com/emirhanayyildiz/codepilot) · [NexSearch](https://github.com/emirhanayyildiz/nexsearch)
 
-## 💻 Featured Projects
-- **LUMA Studio** — An independent development project.
-- **GökRadar Ar-Ge** — Technology and software development.
-- **AI Status Hub** — Open-source contribution.
-
-## 🌍 Open Source
-I enjoy exploring open-source projects, fixing bugs, improving software, and learning from developers around the world.
-
-## 📫 Connect
-- GitHub: [emirhanayyildiz](https://github.com/emirhanayyildiz)
+</div>
 
 ---
 
-## 🏆 Certifications & Achievements
+## About
 
-The Science of Apps credentials below include direct verification links. The previous local image links were removed because those image files are not present in this profile repository.
+I work on software projects across web development, developer tools, and applied AI. I enjoy taking an idea from a prototype to a documented project, writing tests, investigating bugs, and improving code through feedback.
 
-| Certification | Issuer | Credential ID | Verification |
-| :--- | :--- | :--- | :--- |
-| **Microsoft Certified Software Engineer** · Top 1% | Science of Apps | `SOA-MCSE-UUHT-2UAP` | [Verify certificate](https://scienceofapps.com/certification/verify/?id=SOA-MCSE-UUHT-2UAP) |
-| **Git and GitHub Proficiency** · Top 1% | Science of Apps | `SOA-GIT-F98B-EHBY` | [Verify certificate](https://scienceofapps.com/certification/verify/?id=SOA-GIT-F98B-EHBY) |
-| **REST API Testing** · Top 1% | Science of Apps | `SOA-REST-W5KT-4Z2E` | [Verify certificate](https://scienceofapps.com/certification/verify/?id=SOA-REST-W5KT-4Z2E) |
-| **Copilot Training** | BTK Akademi | `789d281a-f09e-489a-99b8-40a5f2268f9a` | [Open BTK Akademi](https://www.btkakademi.gov.tr/) |
-| **Turkish Defense Industry Ecosystem** | BTK Akademi · Savunma Sanayii Akademi | `16447f15-c376-417a-8e8d-f281dfbb8ed7` | [Open BTK Akademi](https://www.btkakademi.gov.tr/) |
+My current focus is on:
+- JavaScript and TypeScript application development
+- Programming language tooling: tokenization, parsing, ASTs, and runtimes
+- AI-assisted developer tools and web applications
+- Testing, debugging, and maintainable project documentation
+- Open-source collaboration and code review
 
-> **Note:** Verification for Science of Apps certificates opens the issuer's credential-check page. BTK Akademi entries currently link to the issuer portal; their individual certificate image or public verification URL has not been added to this repository yet.
+## Featured work
+
+### [Luma Studio](https://github.com/emirhanayyildiz/luma-studio)
+**A small declarative language and standalone Web UI runtime.**
+
+- Own tokenizer, parser, and AST compilation pipeline
+- Reactive state system and component syntax
+- Runtime safety checks and source-positioned errors
+- Zero external runtime dependencies
+- Version documented in the repository: **v0.5.0**
+
+**Tech:** JavaScript · Language tooling · Runtime design
+
+### [CodePilot](https://github.com/emirhanayyildiz/codepilot)
+**An AI-assisted coding workspace for creating, editing, and previewing projects.**
+
+- Chat-based coding interface and project workspace
+- Separate management of HTML, CSS, and JavaScript files
+- Code blocks and project preview workflow
+- Server-side integrations documented in the repository
+
+**Tech:** React · TypeScript · TanStack · Vite · AI SDK · Supabase
+
+> The repository documents a test report of 33 passing tests. This is the recorded report, not a claim that the tests were rerun in every environment. The repository currently has no license file; check its terms before reusing the code.
+
+### [NexSearch](https://github.com/emirhanayyildiz/nexsearch)
+**A bilingual search interface built around a web relay.**
+
+- Turkish and English interface
+- Cloudflare Worker relay and a separate search relay
+- Browser-local shortcuts, history, and settings
+- Live deployment: [nexsearchh.vercel.app](https://nexsearchh.vercel.app)
+
+**Tech:** HTML · CSS · JavaScript · Python · Node.js · Cloudflare Workers · Vercel
+
+> This repository states that all rights are reserved. It is public to read, not presented as an open-source-licensed project.
+
+## Open-source contributions
+
+I am building experience by investigating reported issues, preparing focused fixes, and adding regression tests.
+
+| Project | Contribution | Status |
+|---|---|---|
+| [Stopdeck #38](https://github.com/tohar241/stopdeck/pull/38) | Avoid duplicate workspace-history entries when navigating | Open |
+| [Rocketbox Three.js #351](https://github.com/ch-bas/rocketbox-threejs/pull/351) | Restore animation error state after navigating back; add regression coverage | Open |
+
+These are proposed pull requests. They are **not described as merged or accepted** unless the maintainers merge them.
+
+## Skills & tools
+
+**Languages:** JavaScript · TypeScript · Python · HTML · CSS
+
+**Web & application development:** React · Vite · TanStack · REST APIs
+
+**Developer practices:** Git · GitHub · debugging · automated tests · documentation
+
+**Platforms & services:** Supabase · Cloudflare Workers · Vercel
+
+I prefer to document what a project currently does, distinguish tested behavior from assumptions, and make limitations visible.
+
+## Certifications & learning
+
+The following credentials are listed with their issuing organizations. A certificate title is not the same as employment or a Microsoft-issued professional certification.
+
+| Credential | Issuer | Credential / verification |
+|---|---|---|
+| Software Engineer assessment (certificate title: “Microsoft Certified Software Engineer”) | Science of Apps | [Verify SOA-MCSE-UUHT-2UAP](https://scienceofapps.com/certification/verify/?id=SOA-MCSE-UUHT-2UAP) |
+| Git and GitHub Proficiency | Science of Apps | [Verify SOA-GIT-F98B-EHBY](https://scienceofapps.com/certification/verify/?id=SOA-GIT-F98B-EHBY) |
+| REST API Testing | Science of Apps | [Verify SOA-REST-W5KT-4Z2E](https://scienceofapps.com/certification/verify/?id=SOA-REST-W5KT-4Z2E) |
+| Copilot training | BTK Akademi | Certificate ID: `789d281a-f09e-489a-99b8-40a5f2268f9a` |
+| Turkish Defence Industry Ecosystem | BTK Akademi / Savunma Sanayii Akademi | Certificate ID: `16447f15-c376-417a-8e8d-f281dfbb8ed7` |
+
+Science of Apps is shown as the issuer of its three credentials. The BTK Akademi credentials are identified by their certificate IDs; individual public verification links have not been added here.
+
+## Contact
+
+- GitHub: [@emirhanayyildiz](https://github.com/emirhanayyildiz)
+- Organization / projects: [GökRadar](https://github.com/emirhanayyildiz?tab=repositories)
 
 ---
 
-*Building, learning, and improving every day.*
+<div align="center">
+
+*Learn continuously. Build carefully. Improve through review.*
+
+</div>
