@@ -14,7 +14,7 @@ Building practical software, exploring language runtimes, and learning through r
 
 [![GitHub followers](https://img.shields.io/github/followers/emirhanayyildiz?style=for-the-badge&logo=github&label=Followers)](https://github.com/emirhanayyildiz?tab=followers)
 [![Public repositories](https://img.shields.io/badge/Public%20repositories-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/emirhanayyildiz?tab=repositories)
-[![Merged PR](https://img.shields.io/badge/Open%20Source-1%20Merged%20PR-2ea44f?style=for-the-badge&logo=github)](https://github.com/study8677/ai-status-hub/pull/29)
+[![Merged PR](https://img.shields.io/badge/Open%20Source-2%20Merged%20PR-2ea44f?style=for-the-badge&logo=github)](https://github.com/study8677/ai-status-hub/pull/29)
 [![CodePilot CI](https://github.com/emirhanayyildiz/codepilot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/emirhanayyildiz/codepilot/actions)
 
 </div>
@@ -76,10 +76,11 @@ I contribute by investigating reported issues, preparing focused fixes, and addi
 | Project | Contribution | Status |
 |---|---|---|
 | [AI Status Hub #29](https://github.com/study8677/ai-status-hub/pull/29) | Fixed filtering of timestamp-resolved Statuspage incidents and added regression tests | **Merged** |
+| [Browser Sense #52](https://github.com/Veer376/browser-sense/pull/52) | Fixed the copy-button timer after repeated clicks | **Merged** |
 | [Stopdeck #38](https://github.com/tohar241/stopdeck/pull/38) | Avoid duplicate workspace-history entries when navigating | Open |
 | [Rocketbox Three.js #351](https://github.com/ch-bas/rocketbox-threejs/pull/351) | Restore animation error state after navigating back; add regression coverage | Open |
 
-The AI Status Hub contribution was merged by the maintainers. The Stopdeck and Rocketbox changes remain proposed pull requests and are not presented as accepted.
+The AI Status Hub and Browser Sense contributions were merged by their maintainers. The Stopdeck and Rocketbox changes remain proposed pull requests and are not presented as accepted.
 
 ## Engineering highlights
 
