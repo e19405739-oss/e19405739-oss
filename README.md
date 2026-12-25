@@ -62,14 +62,15 @@ My current focus is on:
 
 ## Open-source contributions
 
-I am building experience by investigating reported issues, preparing focused fixes, and adding regression tests.
+I contribute by investigating reported issues, preparing focused fixes, and adding regression tests.
 
 | Project | Contribution | Status |
 |---|---|---|
+| [AI Status Hub #29](https://github.com/study8677/ai-status-hub/pull/29) | Fixed filtering of timestamp-resolved Statuspage incidents and added regression tests | **Merged** |
 | [Stopdeck #38](https://github.com/tohar241/stopdeck/pull/38) | Avoid duplicate workspace-history entries when navigating | Open |
 | [Rocketbox Three.js #351](https://github.com/ch-bas/rocketbox-threejs/pull/351) | Restore animation error state after navigating back; add regression coverage | Open |
 
-These are proposed pull requests. They are **not described as merged or accepted** unless the maintainers merge them.
+The AI Status Hub contribution was merged by the maintainers. The Stopdeck and Rocketbox changes remain proposed pull requests and are not presented as accepted.
 
 ## Skills & tools
 
