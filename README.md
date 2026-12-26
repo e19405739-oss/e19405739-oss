@@ -19,7 +19,7 @@ A declarative Web UI language and standalone JavaScript runtime with its own tok
 
 **Stack:** JavaScript · Runtime design · Language tooling
 
-### [CodePilot](https://github.com/emirhanayyildiz/codepilot) · [Vercel deployment](https://codepilot-ai-psi-seven.vercel.app/)
+### [CodePilot](https://github.com/emirhanayyildiz/codepilot) · [Vercel deployment (SSO protected)](https://codepilot-ai-psi-seven.vercel.app/)
 An AI-assisted coding workspace for creating, editing, and previewing web projects.
 
 **Stack:** React · TypeScript · TanStack · Vite · AI SDK · Supabase
