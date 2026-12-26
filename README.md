@@ -2,11 +2,11 @@
 
 # Emirhan Ayyıldız
 
-**Independent Software Developer · Web Engineering · Developer Tools · Applied AI**
+**Software Developer · Web Engineering · Developer Tools · Applied AI**
 
-I design and build practical software, from browser-based applications to language tooling and AI-assisted developer workflows. I value clear architecture, reliable behavior, readable documentation, and tests that make changes safer.
+I build browser applications, developer tools, and language-related software. My current focus is JavaScript/TypeScript, practical product engineering, API integration, testing, and clear technical documentation.
 
-[GitHub](https://github.com/emirhanayyildiz) · [GökRadar](https://gokradar.vercel.app) · [Projects](#featured-projects)
+[GitHub](https://github.com/emirhanayyildiz) · [GökRadar](https://gokradar.vercel.app) · [Featured projects](#featured-projects)
 
 </div>
 
@@ -14,14 +14,14 @@ I design and build practical software, from browser-based applications to langua
 
 ## Featured projects
 
-| Project | What it does | Technologies | Demo |
+| Project | Scope | Technologies | Demo / status |
 |---|---|---|---|
-| **[Luma Studio](https://github.com/emirhanayyildiz/luma-studio)** | A declarative Web UI language with a tokenizer, parser, AST compiler, and standalone JavaScript runtime. | JavaScript · Language tooling · Runtime design | [Playground](https://luma-studio-playground.vercel.app/) |
-| **[CodePilot](https://github.com/emirhanayyildiz/codepilot)** | An AI-assisted coding workspace for editing and previewing web projects. | React · TypeScript · TanStack · Vite · Supabase | [Vercel deployment — access protected](https://codepilot-ai-psi-seven.vercel.app/) |
-| **[NexSearch](https://github.com/emirhanayyildiz/nexsearch)** | A bilingual search interface with a web relay, local shortcuts, history, and settings. | HTML · CSS · JavaScript · Python · Node.js · Cloudflare Workers | [Live website](https://nexsearchh.vercel.app/) |
-| **[GökRadar](https://github.com/emirhanayyildiz/gokradar)** | Technical website-discovery resources, including sitemap, crawler rules, and AI-readable site context. | Technical SEO · XML · Web metadata | [Live website](https://gokradar.vercel.app/) |
-| **[GeoRadar](https://github.com/emirhanayyildiz/georadar)** | A browser dashboard for recent global earthquakes and the International Space Station's position. | HTML5 · Canvas · JavaScript · Public APIs | [Live application](https://georadar-live.vercel.app/) |
-| **[PikselKamera](https://github.com/emirhanayyildiz/pikselcam)** | A browser-based camera and image-effects studio with local Canvas processing. | HTML5 · Canvas · JavaScript · WebRTC | [Live application](https://pikselcam-live.vercel.app/) |
+| **[Luma Studio](https://github.com/emirhanayyildiz/luma-studio)** | Declarative Web UI language with tokenizer, parser, AST compiler, and standalone JavaScript runtime. | JavaScript · Language tooling · Runtime design | [Browser playground](https://luma-studio-playground.vercel.app/) · [Build workflow](https://github.com/emirhanayyildiz/luma-studio/actions) |
+| **[CodePilot](https://github.com/emirhanayyildiz/codepilot)** | AI-assisted coding workspace for editing and previewing web projects. | React · TypeScript · TanStack · Vite · Supabase | [Repository](https://github.com/emirhanayyildiz/codepilot) · [CI status](https://github.com/emirhanayyildiz/codepilot/actions) |
+| **[NexSearch](https://github.com/emirhanayyildiz/nexsearch)** | Bilingual search interface with a web relay, local shortcuts, history, and settings. | HTML · CSS · JavaScript · Python · Node.js · Cloudflare Workers | [Live website](https://nexsearchh.vercel.app/) |
+| **[GökRadar](https://github.com/emirhanayyildiz/gokradar)** | Technical SEO and crawler-discovery resources for the GökRadar website; this repository is not the full website application. | Technical SEO · XML · Web metadata | [Live website](https://gokradar.vercel.app/) |
+| **[GeoRadar](https://github.com/emirhanayyildiz/georadar)** | Browser dashboard for recent global earthquakes and the International Space Station's position. | HTML5 · Canvas · JavaScript · Public APIs | [Live application](https://georadar-live.vercel.app/) |
+| **[PikselKamera](https://github.com/emirhanayyildiz/pikselcam)** | Browser-based camera and image-effects studio with client-side Canvas processing. | HTML5 · Canvas · JavaScript · WebRTC | [Live application](https://pikselcam-live.vercel.app/) |
 
 ## Engineering focus
 
@@ -31,7 +31,12 @@ I design and build practical software, from browser-based applications to langua
 - **Engineering practices:** Git, code review, debugging, automated testing, CI, technical documentation
 - **Deployment:** Vercel
 
-I aim to make project claims verifiable: documentation distinguishes implemented functionality from planned work, and protected demos are labelled as protected.
+## Current quality signals
+
+- **Luma Studio:** Latest GitHub Actions installer workflow completed successfully, including Windows, macOS, and Android APK jobs. [View workflow](https://github.com/emirhanayyildiz/luma-studio/actions)
+- **GökRadar:** Latest Pages build and deployment workflow completed successfully. [View workflow](https://github.com/emirhanayyildiz/gokradar/actions)
+- **CodePilot:** The latest CI run passed 33 tests and ESLint, but its production build failed because the route imports a missing `ChatWindow` component. This is a known outstanding issue, not a green build. [View failed run](https://github.com/emirhanayyildiz/codepilot/actions/runs/51961968127)
+- **NexSearch, GeoRadar, and PikselKamera:** No recent GitHub Actions run was found during this profile review; this does not by itself mean the applications are broken.
 
 ## Open-source contributions
 
@@ -52,12 +57,13 @@ Merged means accepted by the repository maintainers. Open contributions are prop
 - Copilot training — **BTK Akademi**. Certificate ID: `789d281a-f09e-489a-99b8-40a5f2268f9a`
 - Turkish Defence Industry Ecosystem — **BTK Akademi / Savunma Sanayii Akademi**. Certificate ID: `16447f15-c376-417a-8e8d-f281dfbb8ed7`
 
-## How I work
+## Engineering approach
 
-1. Understand the problem and define a small, testable scope.
-2. Build in clear, reviewable increments.
-3. Add tests and document setup, limitations, and decisions.
-4. Deploy, collect feedback, and improve.
+1. Define a small, testable problem.
+2. Implement changes in reviewable increments.
+3. Run tests and builds; report failures honestly.
+4. Document setup, limitations, and decisions.
+5. Deploy and improve from feedback.
 
 <div align="center">
 
